@@ -24,4 +24,4 @@
 
 - [ ] Harden process-tree termination on Unix and Windows.
 - [ ] Vendor or harden portable-pty's Windows ConPTY backend.
-- [ ] Integrate persistent terminals and ordered groups into OpenTUI.
+- [ ] Integrate persistent terminals and ordered groups into ClawTUI.

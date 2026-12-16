@@ -377,7 +377,7 @@ Platform signing will be added later.
 - Ordinary API operations use one framed JSON request per connection;
   subscriptions keep the authenticated connection open for ordered live events.
 - The Claw backend proxy and ordered group APIs are implemented, but the
-  OpenTUI client integration is not.
+  ClawTUI client integration is not.
 - Windows uses portable-pty's published ConPTY backend and is not hardened yet.
 - Child process-tree cleanup is not complete beyond portable-pty's root killer.
 - Cold-client checkpoint transport is not implemented.
